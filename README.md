@@ -2,6 +2,8 @@
 
 A curated library of AI prompts for text, code, image, audio, and multi-modal use cases. Organized by domain with ready-to-use templates, Jupyter notebooks, and short usage notes.
 
+![AqwelAI Prompt Hub banner](assets/prompthub-banner.png)
+
 ---
 
 ## Table of contents
